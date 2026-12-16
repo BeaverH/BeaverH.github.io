@@ -1,0 +1,1 @@
+import{i as e}from"./chunk-useQuery-B7YEqqni.js";import{t}from"./chunk-useMutation-Mo4HKGqR.js";function n(n){let r=e(),{invalidateKeys:i,onSuccess:a,...o}=n;return t({...o,onSuccess:async(e,t,n)=>{if(i){let n=typeof i==`function`?i(e,t):i;n.length&&await Promise.all(n.map(e=>r.invalidateQueries({queryKey:e})))}await a?.(e,t,n)}})}export{n as t};

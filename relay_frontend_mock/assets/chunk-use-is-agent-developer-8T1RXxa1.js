@@ -1,0 +1,1 @@
+import{Zn as e}from"./index-CT6BvkTl.js";function t(t){return e(t)===`ROLE_AGENT_DEVELOPER`}export{t};

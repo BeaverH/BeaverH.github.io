@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-jsx-runtime-BiX_BIZ9.js";import{t}from"./chunk-utils-FREdMtAG.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`div`,{"data-slot":`skeleton`,className:t(`animate-pulse rounded-md bg-muted`,e),...r})}export{r as t};

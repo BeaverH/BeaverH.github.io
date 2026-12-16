@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-jsx-runtime-BiX_BIZ9.js";import{t}from"./chunk-loader-circle-jYQDa5g5.js";import{t as n}from"./chunk-utils-FREdMtAG.js";var r=e();function i({className:e,...i}){return(0,r.jsx)(t,{"aria-hidden":`true`,className:n(`animate-spin motion-reduce:animate-none`,e),...i})}export{i as t};

@@ -1,0 +1,24 @@
+name: Verify Relay Pages
+on:
+  push:
+    branches: [main]
+    paths: ['relay_frontend_mock/**', '.github/workflows/relay-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deployed entry
+        working-directory: relay_frontend_mock
+        run: |
+          set -eu
+          entry=$(grep -oE '/relay_frontend_mock/assets/index-[a-zA-Z0-9_-]+\.js' index.html | head -1)
+          test -n "$entry"
+          for i in {1..30}; do
+            if curl -fsS https://beaverh.github.io/relay_frontend_mock/ | grep -Fq "$entry" && curl -fsS "https://beaverh.github.io$entry" -o /dev/null; then exit 0; fi
+            sleep 10
+          done
+          exit 1

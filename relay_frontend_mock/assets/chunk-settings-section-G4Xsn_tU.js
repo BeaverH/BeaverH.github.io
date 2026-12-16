@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-jsx-runtime-BiX_BIZ9.js";import{t}from"./chunk-page-header-B_jUyrhh.js";var n=e();function r({action:e,children:r,description:i,title:a}){return(0,n.jsxs)(`section`,{className:`min-w-0 space-y-6`,children:[(0,n.jsx)(t,{title:a,description:i,actions:e}),(0,n.jsx)(`div`,{className:`min-w-0`,children:r})]})}export{r as t};

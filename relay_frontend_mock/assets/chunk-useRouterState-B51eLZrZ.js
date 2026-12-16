@@ -1,0 +1,1 @@
+import{o as e,s as t}from"./chunk-preload-helper-BG1NTBE-.js";import{t as n}from"./chunk-useRouter-Ct0hojt2.js";function r(r){let i=n({warn:r?.router===void 0}),a=r?.router||i;return t(a.stores.__store,e(r,a))}export{r as t};

@@ -1,0 +1,1 @@
+function e(){return location.hash.slice(1).split(`?`)[0]||`/`}function t(e){return location.pathname+location.search+`#`+e}export{t as n,e as t};
