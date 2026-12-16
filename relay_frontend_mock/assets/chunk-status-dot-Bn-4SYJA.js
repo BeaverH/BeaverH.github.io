@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-jsx-runtime-BiX_BIZ9.js";import{t}from"./chunk-utils-FREdMtAG.js";import{k as n}from"./index-GjUl_fJS.js";var r=e();function i({label:e,tone:i=`neutral`}){return(0,r.jsxs)(`span`,{className:`inline-flex items-center gap-2 text-xs font-medium`,children:[(0,r.jsx)(`span`,{className:t(`size-2 rounded-full`,n(i,`dot`))}),e]})}export{i as t};

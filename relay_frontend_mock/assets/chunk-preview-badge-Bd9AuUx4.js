@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-jsx-runtime-BiX_BIZ9.js";import{t}from"./chunk-badge-Ch4HNxih.js";import{hi as n}from"./index-GjUl_fJS.js";var r=e();function i(){return(0,r.jsxs)(t,{variant:`outline`,className:`gap-1 text-muted-foreground`,children:[(0,r.jsx)(n,{className:`size-3`}),`UI preview`]})}export{i as t};
